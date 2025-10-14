@@ -1,0 +1,106 @@
+! ===========================================
+!Title: RefuseAd DNS Blocklist
+!Version: 1.0
+!Homepage: https://github.com/Dhgaj/RefuseAd
+!License: https://github.com/Dhgaj/RefuseAd/blob/main/LICENSE
+
+! ===========================================
+! 使用说明：
+! 1. 将此文件导入 AdGuard 
+! 2. 开启 VPN / DNS 拦截模式
+! 3. 保持“移动广告过滤器”启用，拦截率更高
+! 4. 日志调试新弹窗域名，再添加到此黑名单
+! ===========================================
+
+! ===== 常见开屏广告 SDK =====
+||ad.toutiaoapi.com^$important
+||adukwai.com^$important
+||appsflyer.com^$important
+||bdstatic.com^$important
+||cm-10-187.getui.com^$important
+||cpro.baidu.com^$important
+||gdt.qq.com^$important
+||mob.com^$important
+||mobvista.com^$important
+||mssdk.volces.com^$important
+||pangle.cn^$important
+||pangolin-sdk-toutiao.com^$important
+||pglstatp.com^$important
+||queniusz.com^$important
+||sdk.open.talk.getui.com^$important
+||umeng.com^$important
+||union.baidu.com^$important
+||volces.com^$important
+||volces.com.queniusz.com^$important
+
+! ===== 淘宝 / 阿里系活动 / App 内跳转 =====
+||acs.m.taobao.com^$important
+||market.m.taobao.com^$important
+||market.m.taobao.com/app/starlink^$important
+||pages-fast.m.taobao.com^$important
+||starlink.taobao.com^$important
+
+! ===== 拼多多活动 / 广告 / 跳转 =====
+||ad.pinduoduo.com^$important
+||cdn.yangkeduo.com^$important
+||lp.pinduoduo.com^$important
+||meta.pinduoduo.com^$important
+||mobile.yangkeduo.com^$important
+||ta.pinduoduo.com^$important
+||tracking.pinduoduo.com^$important
+
+! ===== 京东广告 / 活动 =====
+||ccc-x.jd.com^$important
+||item.m.jd.com^$important
+||wqs.jd.com^$important
+
+! ===== 校园 / 教育类 App 弹窗 SDK =====
+||p2-lm.adukwai.com^$important
+||rqd.qq.com^$important
+
+! ===== 视频类广告 / 短视频 App =====
+||api.amemv.com^$important
+||lf.snssdk.com^$important
+||v2.reflowapi.com^$important
+
+! ===== 游戏 / 应用推广平台 =====
+||mintegral.com^$important
+||ironsource.mobi^$important
+||adcolony.com^$important
+||unityads.unity3d.com^$important
+
+! ===== 其他可能广告弹窗域名 =====
+||ios.bugly.qq.com^$important
+||oth.bls.mdt.qq.com^$important
+||sentry.io^$important
+||szmg.qq.com^$important
+
+! ===== 动态路径通配拦截 =====
+||jd.com/dsp/nc^$important
+||pinduoduo.com/poros/h5^$important
+||taobao.com/markets/m^$important
+||pinduoduo.com/marketing/^$important
+||jd.com/promotion/^$important
+
+! ===== 可选屏蔽（非广告，仅统计 / 崩溃） =====
+||log.umeng.com^
+||monitor.aliyun.com^
+||bugly.qq.com^
+||sentry.io^
+||data.flurry.com^
+||crashlytics.com^
+
+! ===== CSS / DOM 元素拦截（H5 弹窗 / iframe 广告） =====
+||df.tanx.com^$important
+||lp.pinduoduo.com/poros/h5^$important
+||tns.simba.taobao.com^$important
+||wqs.jd.com/downloadApp^$important
+##.popup-ad
+##div[class*="ad"]
+##iframe[src*="ads"]
+
+! ===========================================
+! END OF FILE
+! Rule count: 87
+! Last audit: 2025-10-14
+! ===========================================

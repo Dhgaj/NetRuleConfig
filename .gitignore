@@ -1,0 +1,42 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Build Artifacts
+build/
+dist/
+target/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+vendor/
+
+# Log Files
+*.log
+log/
+
+# Temporary Files
+*~
+*.tmp
+tmp/
+
+# Configuration Files (sensitive or local)
+.env
+.env.*
+config.local.js
+
+# Test Files
+test.txt
