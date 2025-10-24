@@ -3,7 +3,7 @@
 !Version: 1.0
 !Homepage: https://github.com/Dhgaj/RefuseAd
 !License: https://github.com/Dhgaj/RefuseAd/blob/main/LICENSE
-!URL: xxxxxxxxxxx
+!URL: https://raw.githubusercontent.com/Dhgaj/RefuseAd/refs/heads/main/filters/allowlist.txt
 ! ===========================================
 
 ! ===========================================

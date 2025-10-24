@@ -3,7 +3,8 @@
 !Version: 1.0
 !Homepage: https://github.com/Dhgaj/RefuseAd
 !License: https://github.com/Dhgaj/RefuseAd/blob/main/LICENSE
-!URL:
+! URL (GitHub Raw): https://raw.githubusercontent.com/Dhgaj/RefuseAd/refs/heads/main/dns/blocklist.txt
+! URL (CDN Mirror, 推荐): https://cdn.jsdelivr.net/gh/Dhgaj/RefuseAd@main/dns/blocklist.txt
 ! ===========================================
 
 ! ===========================================
