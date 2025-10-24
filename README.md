@@ -11,4 +11,10 @@
 本项目的过滤规则可能会导致部分网站或应用功能异常，甚至无法访问。请谨慎使用，并在遇到问题时尝试禁用规则或将受影响的域名添加到白名单。
 
 ## 📦 使用方式
-在 AdGuard中添加自定义订阅：**https://raw.githubusercontent.com/Dhgaj/RefuseAd/refs/heads/main/filters/refusead_dns_blocklist.txt**
+在 AdGuard 中添加自定义订阅，可任选以下任意一个链接：
+
+- **GitHub 原始源（较慢）**  
+  https://raw.githubusercontent.com/Dhgaj/RefuseAd/refs/heads/main/dns/blocklist.txt
+
+- **jsDelivr CDN 加速源（推荐）**  
+  https://cdn.jsdelivr.net/gh/Dhgaj/RefuseAd@main/dns/blocklist.txt

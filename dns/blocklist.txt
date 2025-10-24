@@ -1,9 +1,10 @@
 ! ===========================================
 !Title: RefuseAd DNS Blocklist
 !Version: 1.0
-!Last updated: 2025-10-14
 !Homepage: https://github.com/Dhgaj/RefuseAd
-!License: https://github.com/Dhgaj/RefuseAd/main/LICENSE
+!License: https://github.com/Dhgaj/RefuseAd/blob/main/LICENSE
+!URL:
+! ===========================================
 
 ! ===========================================
 ! 使用说明：
@@ -13,51 +14,25 @@
 ! 4. 日志调试新弹窗域名，再添加到此黑名单
 ! ===========================================
 
-! ===== 核心广告 SDK =====
-||pglstatp-toutiao.com^$important
-||pangolin-sdk-toutiao.com^$important
-||volces.com^$important
-||gdt.qq.com^$important
-||ad.qq.com^$important
-||umeng.com^$important
-||mob.com^$important
-||bugly.qq.com^$important
-||appsflyer.com^$important
-||adashx.ut.taobao.com^$important
-||ads.heytapmobi.com^$important
-||ads.oppomobile.com^$important
-
-! ===== 电商推广 / 活动页 =====
-||taobao.com/markets/m^$important
-||jd.com/promotion/^$important
-||pinduoduo.com/marketing/^$important
-
-! ===== 视频类广告 =====
-||ad.youku.com^$important
-||t7z.cupid.ptqy.gitv.tv^$important
-||ad.mgtv.com^$important
-||yximgs.com^$important
-
-! ===== 国际广告平台 =====
-||doubleclick.net^$important
-||googlesyndication.com^$important
-||unityads.unity3d.com^$important
-||applovin.com^$important
-||vungle.com^$important
-
 ! ===== 常见开屏广告 SDK =====
 ||ad.toutiaoapi.com^$important
 ||adukwai.com^$important
+||appsflyer.com^$important
 ||bdstatic.com^$important
 ||cm-10-187.getui.com^$important
 ||cpro.baidu.com^$important
+||gdt.qq.com^$important
+||mob.com^$important
 ||mobvista.com^$important
 ||mssdk.volces.com^$important
 ||pangle.cn^$important
+||pangolin-sdk-toutiao.com^$important
 ||pglstatp.com^$important
 ||queniusz.com^$important
 ||sdk.open.talk.getui.com^$important
+||umeng.com^$important
 ||union.baidu.com^$important
+||volces.com^$important
 ||volces.com.queniusz.com^$important
 
 ! ===== 淘宝 / 阿里系活动 / App 内跳转 =====
@@ -128,6 +103,6 @@
 
 ! ===========================================
 ! END OF FILE
-! Rule count: 83
+! Rule count: 87
 ! Last audit: 2025-10-14
 ! ===========================================

@@ -39,4 +39,8 @@ tmp/
 config.local.js
 
 # Test Files
-test.txt
+test**
+
+
+# Version Files
+version
