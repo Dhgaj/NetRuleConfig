@@ -1,0 +1,44 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build
+dist/
+build/
+out/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Security / Certificates
+*.pem
+*.crt
+*.key
+*.p12
+*.cer
+*.pfx
+*.asc
