@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Source
+Source/
+
+# Backup
+Backup/
+
+# Trash
+.Trash/
+
+# Test
+test*
