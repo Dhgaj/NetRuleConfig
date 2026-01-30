@@ -1,0 +1,21 @@
+! ===========================================
+!Title: RefuseAd Filters Allowlist
+!Version: 1.0
+!Homepage: https://github.com/Dhgaj/RefuseAd
+!License: https://github.com/Dhgaj/RefuseAd/blob/main/LICENSE
+!URL: https://raw.githubusercontent.com/Dhgaj/RefuseAd/refs/heads/main/filters/allowlist.txt
+! ===========================================
+
+! ===========================================
+! 使用说明：
+! 1. 将此文件导入 AdGuard 
+! 2. 开启 VPN / DNS 拦截模式
+! ===========================================
+
+
+
+! ===========================================
+! END OF FILE
+! Rule count: 0
+! Last audit: 2025-10-25
+! ===========================================
